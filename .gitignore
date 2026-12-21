@@ -1,3 +1,8 @@
+# the TestRun.* files are the .c and .java files that are used to run an ADT or other, but are not pushed to the remote repo
+TestRun.*
+##############################
+## C
+##############################
 # Prerequisites
 *.d
 
@@ -53,3 +58,43 @@ dkms.conf
 
 # debug information files
 *.dwo
+
+
+##############################
+## Java
+##############################
+.mtj.tmp/
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+hs_err_pid*
+replay_pid*
+
+##############################
+## Eclipse
+##############################
+.settings/
+bin/
+tmp/
+.metadata
+.classpath
+.project
+*.tmp
+*.bak
+*.swp
+*~.nib
+local.properties
+.loadpath
+.factorypath
+
+##############################
+## OS X
+##############################
+.DS_Store
+
+##############################
+## Miscellaneous
+##############################
+*.log
