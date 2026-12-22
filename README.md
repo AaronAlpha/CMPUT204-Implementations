@@ -14,6 +14,6 @@ This repo serves as a place for me to practice my C-lang (and Java) and the impl
 
 
 ## References
-(Besides the YT vids used (and/or other sources listed below), all the content/references have come from slide/notes of CMPUT 204, from the University of Alberta, from Dr X. Tan)
+(Besides the YT vids used (and/or other future sources listed below), all the content/references have come from slide/notes of CMPUT 204, from the University of Alberta, from Dr X. Tan and/or other Profs who handled the course in the past)
 1. [YT Vid I used to guide me to understand and implement a **LinkedList** in Java](https://www.youtube.com/watch?v=IsWmLiNvaRM)
 2. [YT Vid I used to guide me to understand and implement a **HashTable** in Java](https://www.youtube.com/watch?v=azoYvyKOCBQ)
