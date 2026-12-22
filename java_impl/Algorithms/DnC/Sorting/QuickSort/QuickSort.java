@@ -6,7 +6,9 @@ public class QuickSort{
 
   public static int partition(ArrayList<Integer> A, int p, int r) {
     int pivot = A.get(r);
-    
+    if(p != 0){
+      i = p - 1;
+    } // can't do i = p - 1 directly as, unlike the lecture slides and convention to use 1-based indexing, java is 0-based indexing, and doing p - 1, then i = -1 which would be a mess
 
 
 
